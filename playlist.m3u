@@ -145,14 +145,14 @@ https://hls02ns.antenaplay.ro/hls/euronews-ro-sd/index.m3u8
 http://89.44.231.73:7000/eurosport
 #EXTINF:-1 group-title="Romania TV",Eurosport 2 Romania
 http://89.44.231.73:7000/eurosport2
+#EXTINF:-1 group-title="Romania TV",Exploris (576i)
+http://89.38.8.130:39419
 #EXTINF:-1 group-title="Romania TV",Favorit TV2 (1080i)
 http://91.235.165.117:8002/play/a00o/index.m3u8
 #EXTINF:-1 group-title="Romania TV",Favorit TV (576p)
 https://hls02ns.antenaplay.ro/hls/favorit-sd/index.m3u8
 #EXTINF:-1 group-title="Romania TV",Film Cafe Romania (576i)
 https://rundle.tv/proxy5.php?src=https://atlantida1.aquax001.shop/cofyfilm/usergendxn8lzrnd.m3u8
-#EXTINF:-1 group-title="Romania TV",Film Mania Romania (576i)
-https://dokagents.site/live/filmmania/mono.m3u8
 #EXTINF:-1 group-title="Romania TV",Film Now (576i)
 https://rundle.tv/proxy5.php?src=https://thor1.syndula001.cfd/df/usergendlg1ks0t2n.m3u8
 #EXTINF:-1 group-title="Romania TV",FILMBOX+ Comedy Romania
