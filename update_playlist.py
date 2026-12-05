@@ -1,6 +1,6 @@
 import urllib.request
 
-RO_URL = "https://" + "iptv-org.github.io" + "/iptv/countries/ro.m3u"
+RO_URL="http://dzcunuwf.lared4.com:80/get.php?username=6637910931842567&password=48503675CD24C15&type=m3u"
 DE_URL = "https://" + "iptv-org.github.io" + "/iptv/countries/de.m3u"
 
 lines = ["#EXTM3U"]
