@@ -83,10 +83,6 @@ https://jmp2.uk/plu-6576c20fb3801200084786c9.m3u8
 https://daserste-live.ard-mcdn.de/daserste/live/hls/int/master.m3u8
 #EXTINF:-1 group-title="Germania TV",DASDING 90.8 (720p)
 https://swrdasdingvr-hls.akamaized.net/hls/live/2018681/dasdingvr/master.m3u8
-#EXTINF:-1 group-title="Germania TV",DAZN 1 Germany
-http://45.142.104.86/stream/25/index.m3u8
-#EXTINF:-1 group-title="Germania TV",DAZN 2 Germany
-http://45.142.104.86/stream/15/index.m3u8
 #EXTINF:-1 group-title="Germania TV",DAZN Darts x Pluto TV
 https://jmp2.uk/plu-64b67f0424ade50008a3be17.m3u8
 #EXTINF:-1 group-title="Germania TV",DAZN Heldinnen x Pluto TV
@@ -443,7 +439,7 @@ http://94.130.48.67:8042/stream/56/index.m3u8
 http://94.130.48.67:8042/stream/53/index.m3u8
 #EXTINF:-1 group-title="Germania TV",Sky Sport News
 http://94.130.48.67:8042/stream/49/index.m3u8
-#EXTINF:-1 group-title="Germania TV",Sky Sport Tennis
+#EXTINF:-1 group-title="Germania TV",Sky Sport Tennis (Germany)
 http://94.130.48.67:8042/stream/55/index.m3u8
 #EXTINF:-1 group-title="Germania TV",Sky Sport Top Event
 http://94.130.48.67:8042/stream/50/index.m3u8
